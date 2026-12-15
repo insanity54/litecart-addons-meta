@@ -1,0 +1,21 @@
+{
+  "name": "litecart-addons-meta",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Shared logic for the Grimtech LiteCart add-on modules: release upload automation and canonical self-promo templates.",
+  "type": "commonjs",
+  "scripts": {
+    "check": "node --check scripts/sync-templates.js && node --check scripts/upload.js && node --check scripts/lib/shared.js && node --test",
+    "sync": "node scripts/sync-templates.js",
+    "sync:check": "node scripts/sync-templates.js --check",
+    "upload": "node scripts/upload.js",
+    "upload:dry-run": "node scripts/upload.js --dry-run"
+  },
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0"
+  }
+}

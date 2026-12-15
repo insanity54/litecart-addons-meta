@@ -1,0 +1,46 @@
+{
+  "modules": {
+    "litecart-postage": {
+      "repo": "../litecart-postage",
+      "github": "insanity54/litecart-postage",
+      "registry": {
+        "id": null,
+        "slug": "litecart-postage",
+        "selectors": {}
+      },
+      "sync": {
+        "readme": true,
+        "funding": true,
+        "adminFooter": "includes/grimtech/self_promo.php"
+      }
+    },
+    "litecart-agent-seo": {
+      "repo": "../litecart-agent-seo",
+      "github": "insanity54/litecart-agent-seo",
+      "registry": {
+        "id": null,
+        "slug": "litecart-agent-seo",
+        "selectors": {}
+      },
+      "sync": {
+        "readme": true,
+        "funding": false,
+        "adminFooter": null
+      }
+    },
+    "litecart-shippo": {
+      "repo": "../litecart-shippo",
+      "github": "insanity54/litecart-shippo",
+      "registry": {
+        "id": null,
+        "slug": "litecart-shippo",
+        "selectors": {}
+      },
+      "sync": {
+        "readme": true,
+        "funding": true,
+        "adminFooter": "public_html/includes/grimtech/self_promo.php"
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+node_modules/
+artifacts/
+.browser-profile/
+*.log
+.DS_Store

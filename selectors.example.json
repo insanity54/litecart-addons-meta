@@ -1,0 +1,6 @@
+{
+  "fileInput": "input[type=\"file\"]",
+  "versionInput": "input[name*=\"version\" i], input[id*=\"version\" i]",
+  "notesInput": "textarea[name*=\"changelog\" i], textarea[id*=\"changelog\" i], textarea[name*=\"notes\" i], textarea[id*=\"notes\" i], textarea[name*=\"description\" i], textarea[id*=\"description\" i], textarea",
+  "submitButton": "button[type=\"submit\"], input[type=\"submit\"]"
+}

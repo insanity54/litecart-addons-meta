@@ -1,0 +1,7 @@
+{
+  "module": "litecart-postage",
+  "version": "1.2.3",
+  "zipSha256": "<sha256 of the release zip — print it with: node scripts/upload.js --dry-run --module litecart-postage --version 1.2.3 --zip <path>>",
+  "nonce": "<single-use random value, e.g. output of: openssl rand -hex 16>",
+  "expiresAt": "<ISO 8601 expiry, at most 24h ahead, e.g. 2026-12-15T12:00:00Z>"
+}
