@@ -116,6 +116,21 @@ authorization files, and `artifacts/` (screenshots, probe dumps, result
 logs) all live outside the repo or are git-ignored; never commit them.
 Probe dumps redact field values, but treat `artifacts/` as sensitive anyway.
 
+## Website
+
+`website/index.html` is a Bootstrap-only static site served from GitHub Pages at
+`litecart-plugins.grimtech.net`. It announces why these LiteCart plugins are
+free (small-business margin preservation) and lists each plugin with a direct
+ZIP download from the GitHub repo main branch plus an octocat icon linking to
+each repository.
+
+- No custom CSS file; only Bootstrap 5 classes and Bootstrap Icons from CDN.
+- Keep it restrained per `no-slop-ui`: no gradients, glassmorphism, pill
+  buttons, or decorative flourishes. Cards are plain Bootstrap cards.
+- Deployment: push to the GitHub repo, enable GitHub Pages (source branch
+  `main`), add custom domain `litecart-plugins.grimtech.net`, and ensure
+  DNS has an A record pointing at GitHub Pages IPs.
+
 ## Conventions
 
 - Keep shared text/code only here; modules receive rendered copies.
