@@ -22,11 +22,11 @@ The goal is to keep logic DRY that is used in several modules, so it never has t
 | `templates/upload-authorization.example.json` | Shape of the one-time authorization file a manager issues before a publish. |
 | `selectors.example.json` | Starting registry-form selectors; copy to `selectors.json` once calibrated with `--probe`. |
 | `tests/` | `node:test` suites for template rendering, sync, and upload authorization. |
-| `website/` | Static site for GitHub Pages at `litecart-plugins.grimtech.net` (Bootstrap only, no custom CSS). |
+| `docs/` | Static site for GitHub Pages at `litecart-plugins.grimtech.net` (Bootstrap only, no custom CSS). |
 
 ## Website
 
-`website/index.html` is a Bootstrap-only static site served from GitHub Pages at
+`docs/index.html` is a Bootstrap-only static site served from GitHub Pages at
 `litecart-plugins.grimtech.net`. It announces why these LiteCart plugins are
 free (small-business margin preservation) and lists each plugin with a direct
 ZIP download from the GitHub repo main branch plus an octocat icon linking to

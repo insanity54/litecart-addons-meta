@@ -118,7 +118,7 @@ Probe dumps redact field values, but treat `artifacts/` as sensitive anyway.
 
 ## Website
 
-`website/index.html` is a Bootstrap-only static site served from GitHub Pages at
+`docs/index.html` is a Bootstrap-only static site served from GitHub Pages at
 `litecart-plugins.grimtech.net`. It announces why these LiteCart plugins are
 free (small-business margin preservation) and lists each plugin with a direct
 ZIP download from the GitHub repo main branch plus an octocat icon linking to
